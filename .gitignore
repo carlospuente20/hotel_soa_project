@@ -1,0 +1,10 @@
+# Entornos virtuales
+venv/
+env/
+
+# Archivos temporales de Python y pytest
+__pycache__/
+.pytest_cache/
+
+# Base de datos simulada (para que cada entorno empiece de cero)
+reservations.json
